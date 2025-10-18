@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Pacifico&display=swap');
+
+:root {
+    --color-primary: #8B4513;
+    --color-secondary: #D2691E;
+    --color-accent: #FFA500;
+    --color-bg: #FFF8E1;
+    --color-text: #4A2E2E;
+    --font-heading: 'Pacifico', cursive;
+    --font-body: 'Merriweather', serif;
+}
+
+body {
+    background-color: var(--color-bg);
+    font-family: var(--font-body);
+    color: var(--color-text);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-body);
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.logo-font {
+    font-family: var(--font-heading);
+    color: var(--color-secondary) !important;
+    font-size: 2rem;
+}
+
+header {
+    background-color: #ffffff;
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.navbar-nav .nav-link {
+    font-weight: 700;
+    color: var(--color-secondary);
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: var(--color-primary);
+}
+
+.region-selector {
+    background-color: #fff;
+    border-left: 5px solid var(--color-secondary);
+}
+
+.region-selector .btn-outline-primary {
+    border-color: var(--color-secondary);
+    color: var(--color-secondary);
+    font-weight: 600;
+}
+
+.region-selector .btn-outline-primary:hover,
+.region-selector .btn-outline-primary.active {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: #fff;
+}
+
+.region-selector .btn-check:checked+.btn-outline-primary {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: #fff;
+}
+
+.region-selector img {
+    border-radius: 3px;
+    height: 20px;
+    object-fit: cover;
+}
+
+.seasonal-title {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: var(--color-secondary);
+}
+
+.seasonal-card .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.seasonal-card .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.seasonal-card .card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.seasonal-card .card-title {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.btn-primary,
+.btn-add {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    font-weight: 600;
+}
+
+.btn-primary:hover,
+.btn-add:hover {
+    background-color: #6a3610;
+    border-color: #6a3610;
+}
+
+.inventory-table {
+    background-color: #fff;
+}
+
+.inventory-table thead {
+    background-color: var(--color-primary) !important;
+    color: #fff;
+}
+
+.inventory-table img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.btn-edit {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: #fff;
+}
+
+.btn-edit:hover {
+    background-color: #e69500;
+    border-color: #e69500;
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.modal-header {
+    background-color: var(--color-bg);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.modal-title {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.footer-custom {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+}
+
+.pagina-app {
+    display: none;
+}

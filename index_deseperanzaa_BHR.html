@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panadería La Desesperanza - Gestión</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="estilo_deseperanzaa_BHR.css">
+</head>
+<body>
+
+    <header class="shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand logo-font" href="#">La Desesperanza</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Inventario</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Pedidos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Clientes</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <section class="region-selector text-center mb-5 p-4 rounded shadow-sm">
+            <h2 class="h4">Selección de Temporada</h2>
+            <p>Elige la región para ver los productos de temporada destacados.</p>
+            <div class="btn-group" role="group" id="regionSelector">
+                <button type="button" class="btn btn-outline-primary active" data-region="mexico">
+                    <img src="img/bandera_mexico.jpg" alt="Bandera México" class="me-2"> Día de Muertos (México)
+                </button>
+                <button type="button" class="btn btn-outline-primary" data-region="usa">
+                    <img src="img/bandera_usa.jpg" alt="Bandera USA" class="me-2"> Halloween (EE.UU.)
+                </button>
+            </div>
+        </section>
+
+        <section id="seasonal-products" class="mb-5">
+            <h3 class="text-center seasonal-title mb-4">Panes de Temporada</h3>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                
+                <div class="col seasonal-card" data-season="mexico">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/pan_muerto.jpg" class="card-img-top" alt="Pan de Muerto">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Muerto Tradicional</h5>
+                            <p class="card-text">Clásico pan de muerto con azahar y azúcar.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$45.00 MXN</h6>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col seasonal-card" data-season="mexico">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/pan_muerto_relleno.jpg" class="card-img-top" alt="Pan de Muerto Relleno">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Muerto Relleno</h5>
+                            <p class="card-text">Relleno de nata o crema pastelera.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$60.00 MXN</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/pumpkin_bread.jpg" class="card-img-top" alt="Pumpkin Bread">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Calabaza (Pumpkin Bread)</h5>
+                            <p class="card-text">Suave, húmedo y especiado con canela, nuez moscada y clavo.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$4.50 USD</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/apple_cinnamon_bread.jpg" class="card-img-top" alt="Apple Cinnamon Bread">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Manzana y Canela</h5>
+                            <p class="card-text">Ideal para el otoño, con trozos de manzana y un toque dulce.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$5.00 USD</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/gingerbread_loaf.jpg" class="card-img-top" alt="Gingerbread Loaf">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Jengibre (Gingerbread Loaf)</h5>
+                            <p class="card-text">Formas de fantasmas o murciélagos, se disfruta en Halloween.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$4.75 USD</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/spice_bread.jpg" class="card-img-top" alt="Spice Bread">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Especias (Spice Bread)</h5>
+                            <p class="card-text">Mezcla de especias otoñales como canela, jengibre y pimienta.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$4.25 USD</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/pumpkin_chocolate_chip.jpg" class="card-img-top" alt="Pumpkin Chocolate Chip">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Calabaza con Chispas</h5>
+                            <p class="card-text">Una variante del clásico, con un toque más dulce.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$5.50 USD</h6>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/banana_nut_bread.jpg" class="card-img-top" alt="Banana Nut Bread">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Plátano con Nueces</h5>
+                            <p class="card-text">Aunque no exclusivo de Halloween, es popular en otoño.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$4.50 USD</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/pumpkin_cranberry.jpg" class="card-img-top" alt="Pumpkin Cranberry Bread">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Calabaza y Arándanos</h5>
+                            <p class="card-text">Combina lo dulce de la calabaza con el toque ácido del arándano.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$5.25 USD</h6>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/pumpkin_marble.jpg" class="card-img-top" alt="Pumpkin Marble Bread">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan de Calabaza Marmoleado</h5>
+                            <p class="card-text">Con un efecto visual llamativo y sabor intenso a chocolate.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$5.75 USD</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/pumpkin_cream_cheese.jpg" class="card-img-top" alt="Pumpkin Bread Cream Cheese">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan con Glaseado de Queso Crema</h5>
+                            <p class="card-text">Perfecto para los que buscan algo más indulgente.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$6.00 USD</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col seasonal-card" data-season="usa" style="display: none;">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="img/decorated_buns.jpg" class="card-img-top" alt="Decorated Buns">
+                        <div class="card-body">
+                            <h5 class="card-title">Panecillos de Halloween Decorados</h5>
+                            <p class="card-text">Formas de calabazas, fantasmas o momias, con glaseado.</p>
+                            <h6 class="card-subtitle mb-2 text-success">$3.00 USD</h6>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="inventory-management">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="h3">Gestión de Inventario General</h2>
+                <button class="btn btn-primary btn-add" data-bs-toggle="modal" data-bs-target="#productModal">
+                    + Agregar Producto
+                </button>
+            </div>
+
+            <div class="table-responsive shadow-sm rounded">
+                <table class="table table-hover table-striped align-middle inventory-table">
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Imagen</th>
+                            <th scope="col">Nombre</th>
+                            <th scope="col">Descripción</th>
+                            <th scope="col">Precio</th>
+                            <th scope="col">Stock</th>
+                            <th scope="col">Temporada</th>
+                            <th scope="col" class="text-center">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>101</td>
+                            <td><img src="img/concha.jpg" alt="Concha" class="img-thumbnail"></td>
+                            <td>Concha de Vainilla</td>
+                            <td>Pan dulce tradicional mexicano.</td>
+                            <td>$12.00</td>
+                            <td>150</td>
+                            <td>Ninguna</td>
+                            <td class="text-center">
+                                <button class="btn btn-warning btn-sm btn-edit" data-bs-toggle="modal" data-bs-target="#productModal">Editar</button>
+                                <button class="btn btn-danger btn-sm btn-delete">Eliminar</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>102</td>
+                            <td><img src="img/baguette.jpg" alt="Baguette" class="img-thumbnail"></td>
+                            <td>Baguette Rústica</td>
+                            <td>Pan francés de corteza crujiente.</td>
+                            <td>$35.00</td>
+                            <td>80</td>
+                            <td>Ninguna</td>
+                            <td class="text-center">
+                                <button class="btn btn-warning btn-sm btn-edit" data-bs-toggle="modal" data-bs-target="#productModal">Editar</button>
+                                <button class="btn btn-danger btn-sm btn-delete">Eliminar</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>201</td>
+                            <td><img src="img/pan_muerto.jpg" alt="Pan de Muerto" class="img-thumbnail"></td>
+                            <td>Pan de Muerto</td>
+                            <td>Solo disponible en Oct-Nov.</td>
+                            <td>$45.00</td>
+                            <td>200</td>
+                            <td>Día de Muertos</td>
+                            <td class="text-center">
+                                <button class="btn btn-warning btn-sm btn-edit" data-bs-toggle="modal" data-bs-target="#productModal">Editar</button>
+                                <button class="btn btn-danger btn-sm btn-delete">Eliminar</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="productModalLabel">Agregar / Editar Producto</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    
+                    <div id="form-error-message" class="alert alert-danger" style="display: none;">
+                        Por favor, corrige los errores en el formulario.
+                    </div>
+
+                    <form id="productForm" novalidate>
+                        <input type="hidden" id="productId">
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="productName" class="form-label">Nombre del Producto</label>
+                                <input type="text" class="form-control" id="productName" required>
+                                <div class="invalid-feedback">
+                                    El nombre es obligatorio.
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="productSeason" class="form-label">Temporada</label>
+                                <select class="form-select" id="productSeason">
+                                    <option value="0">Ninguna</option>
+                                    <option value="1">Día de Muertos</option>
+                                    <option value="2">Halloween</option>
+                                    <option value="3">Navidad</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="productDescription" class="form-label">Descripción</label>
+                            <textarea class="form-control" id="productDescription" rows="3"></textarea>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="productPrice" class="form-label">Precio (Ej: 12.50)</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">$</span>
+                                    <input type="number" class="form-control" id="productPrice" step="0.01" min="0" required>
+                                    <div class="invalid-feedback">
+                                        Ingresa un precio válido (mayor a 0).
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="productStock" class="form-label">Stock (Inventario)</label>
+                                <input type="number" class="form-control" id="productStock" min="0" required>
+                                <div class="invalid-feedback">
+                                    El stock debe ser 0 o mayor.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="productImage" class="form-label">URL de la Imagen</label>
+                            <input type="url" class="form-control" id="productImage" placeholder="img/ejemplo.jpg">
+                        </div>
+
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary" id="saveProduct">Guardar Cambios</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-custom text-center p-4 mt-5">
+        <p class="mb-0">&copy; 2025 La Desesperanza. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="desesperanzaa_BHR.js"></script>
+    
+</body>
+</html>
